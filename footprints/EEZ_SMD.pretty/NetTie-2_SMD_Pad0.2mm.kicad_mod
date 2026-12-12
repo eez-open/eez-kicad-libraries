@@ -1,31 +1,95 @@
-(footprint "NetTie-2_SMD_Pad0.2mm" (version 20221018) (generator pcbnew)
-  (layer "F.Cu")
-  (descr "Net tie, 2 pin, 0.5mm square SMD pads")
-  (tags "net tie")
-  (property "Sheetfile" "STM32H7_MCU.kicad_sch")
-  (property "Sheetname" "STM32H7 MCU")
-  (property "exclude_from_bom" "")
-  (property "ki_description" "Net tie, 2 pins")
-  (property "ki_keywords" "net tie short")
-  (attr exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
-  (net_tie_pad_groups "1, 2")
-  (fp_text reference "REF**" (at 0 -1.2 -180) (layer "F.SilkS") hide
-      (effects (font (size 1 1) (thickness 0.15)))
-    (tstamp 4fb421c9-fc30-4924-b8ab-7a2c4fe7913c)
-  )
-  (fp_text value "NetTie_2" (at 0 1.2 -180) (layer "F.Fab") hide
-      (effects (font (size 1 1) (thickness 0.15)))
-    (tstamp 1c426a22-875f-47d5-aff7-4bc517cad8ab)
-  )
-  (fp_poly
-    (pts
-      (xy -0.2 -0.1)
-      (xy 0.2 -0.1)
-      (xy 0.2 0.1)
-      (xy -0.2 0.1)
-    )
-
-    (stroke (width 0) (type solid)) (fill solid) (layer "F.Cu") (tstamp d5716564-566b-4cdc-a690-d921ab98c21d))
-  (pad "1" smd circle (at -0.2 0) (size 0.2 0.2) (layers "F.Cu") (tstamp 72a75600-5482-4794-b47c-e8676999809e))
-  (pad "2" smd circle (at 0.2 0) (size 0.2 0.2) (layers "F.Cu") (tstamp f84ef694-6584-4edb-871a-b0d86395c4ca))
+(footprint "NetTie-2_SMD_Pad0.2mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Net tie, 2 pin, 0.2mm round SMD pads")
+	(tags "net tie")
+	(property "Reference" "REF**"
+		(at 0 -1.2 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "f556c4b1-1de8-4bdd-8b0f-cfcac28abe04")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "NetTie_2"
+		(at 0 1.2 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7a6a7358-cd2e-4644-beb8-ed7ced2731a3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2e662f2a-b708-4a2a-8cbb-66140c226cbc")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Net tie, 2 pins"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "317b35ae-e834-4802-8704-76c2ccd2bb5b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "exclude_from_bom" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4f50d119-2e45-45fe-b803-3c3667caf171")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetname "STM32H7 MCU")
+	(sheetfile "STM32H7_MCU.kicad_sch")
+	(attr exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+	(net_tie_pad_groups "1, 2")
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy -0.2 -0.1) (xy 0.2 -0.1) (xy 0.2 0.1) (xy -0.2 0.1)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "fe427505-adeb-4116-82b0-b033f7e1816e")
+	)
+	(pad "1" smd circle
+		(at -0.2 0)
+		(size 0.2 0.2)
+		(layers "F.Cu")
+		(uuid "dd3c8431-a397-4348-a77f-56ec536eeaa4")
+	)
+	(pad "2" smd circle
+		(at 0.2 0)
+		(size 0.2 0.2)
+		(layers "F.Cu")
+		(uuid "d14488cb-0c5f-4dba-9041-22514eb1a28b")
+	)
+	(embedded_fonts no)
 )

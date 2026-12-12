@@ -1,0 +1,111 @@
+(footprint "NetTie-2_THT_Pad1.5mm_small"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Net tie, THT pads")
+	(tags "net tie")
+	(property "Reference" "REF**"
+		(at 0 -1.2 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "8e359a42-6889-4fa6-aa68-b8cf954609da")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "NetTie_2"
+		(at 0 1.2 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bb5694e3-b7fa-4f5d-a329-711f5bf348a9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a2960912-b316-4cef-b9c0-43b683676fb4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Net tie, 2 pins"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "08c86875-e96e-4f8d-a745-344b0431afcd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "exclude_from_bom" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b8960e9b-5e10-44b4-b608-265d1e493cd0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetname "STM32H7 MCU")
+	(sheetfile "STM32H7_MCU.kicad_sch")
+	(attr exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+	(net_tie_pad_groups "1, 2")
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "1" thru_hole rect
+		(at -0.85 -0.375)
+		(size 1.25 0.75)
+		(drill 0.4
+			(offset 0.25 0)
+		)
+		(layers "*.Cu")
+		(remove_unused_layers no)
+		(uuid "365c44a8-082d-4bb7-b7e0-169661c70ec5")
+	)
+	(pad "1" thru_hole rect
+		(at -0.85 0.375)
+		(size 1.25 0.75)
+		(drill 0.4
+			(offset 0.25 0)
+		)
+		(layers "*.Cu")
+		(remove_unused_layers no)
+		(uuid "882a20b8-3f95-46cc-9528-ea029886733a")
+	)
+	(pad "2" thru_hole rect
+		(at 0.85 -0.375)
+		(size 1.25 0.75)
+		(drill 0.4
+			(offset -0.25 0)
+		)
+		(layers "*.Cu")
+		(remove_unused_layers no)
+		(uuid "fd5fd841-375b-49f3-9c00-bc395b06ddaf")
+	)
+	(pad "2" thru_hole rect
+		(at 0.85 0.375)
+		(size 1.25 0.75)
+		(drill 0.4
+			(offset -0.25 0)
+		)
+		(layers "*.Cu")
+		(remove_unused_layers no)
+		(uuid "7b8a1f43-091a-425a-9d98-ccf61ae5c9b9")
+	)
+	(embedded_fonts no)
+)

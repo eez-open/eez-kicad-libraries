@@ -1,0 +1,226 @@
+(footprint "R_0805_2012Metric_Test"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Resistor SMD 0805 (2012 Metric)")
+	(tags "resistor")
+	(property "Reference" "REF**"
+		(at 0 -1.3335 0)
+		(layer "F.SilkS")
+		(uuid "7f8f0932-7299-4ddf-8e57-7fc028947048")
+		(effects
+			(font
+				(size 0.8128 0.8128)
+				(thickness 0.1524)
+				(bold yes)
+			)
+		)
+	)
+	(property "Value" "R_0805_2012Metric_Test"
+		(at 0 0.375 0)
+		(layer "F.Fab")
+		(uuid "503f16c4-615d-477f-8a1a-4c913f2f77be")
+		(effects
+			(font
+				(size 0.2 0.2)
+				(thickness 0.025)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ce624f56-ea0a-46bb-8376-6f5a9d6fd8e4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "aac4d036-7b85-4866-924d-a1ef46986da4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.227064 -0.735)
+		(end 0.227064 -0.735)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1b555a6d-5757-4a69-b461-63f836fb37c1")
+	)
+	(fp_line
+		(start -0.227064 0.735)
+		(end 0.227064 0.735)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "18d0e268-c88a-4a25-a13b-ce65dd5ff99b")
+	)
+	(fp_line
+		(start -1.68 -0.95)
+		(end 1.68 -0.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ada6da58-6748-442b-8487-f819756b3754")
+	)
+	(fp_line
+		(start -1.68 0.95)
+		(end -1.68 -0.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ad714c42-4247-4331-a407-b4d89a92eba0")
+	)
+	(fp_line
+		(start 1.68 -0.95)
+		(end 1.68 0.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4fa39921-e963-4997-9bfc-50bc259f416e")
+	)
+	(fp_line
+		(start 1.68 0.95)
+		(end -1.68 0.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3623d510-0ef2-4def-a975-67906bec46c7")
+	)
+	(fp_line
+		(start -1 -0.625)
+		(end 1 -0.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "07ff9eba-e481-4bae-8291-aa051f6566ee")
+	)
+	(fp_line
+		(start -1 0.625)
+		(end -1 -0.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "730e7ba5-5d64-4f45-9a39-304e13de38bb")
+	)
+	(fp_line
+		(start 1 -0.625)
+		(end 1 0.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7d3b49c5-16bf-47cb-afb5-5837b50e5aa2")
+	)
+	(fp_line
+		(start 1 0.625)
+		(end -1 0.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "953c5f15-a988-4650-9a11-cb59192eaf72")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "3988b6c0-fc15-4b51-b0f3-c11519cca43a")
+		(effects
+			(font
+				(size 0.2 0.2)
+				(thickness 0.025)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at -1.27 0.475)
+		(size 1.2 1.55)
+		(drill 0.5
+			(offset 0.25 -0.4)
+		)
+		(layers "*.Cu" "F.Mask" "F.Paste")
+		(remove_unused_layers yes)
+		(keep_end_layers no)
+		(roundrect_rratio 0.25)
+		(uuid "dd58f867-baf3-439d-b612-5eb6e36eae95")
+	)
+	(pad "1" smd roundrect
+		(at -1.27 0.475)
+		(size 1.2 1.55)
+		(drill
+			(offset 0.25 -0.4)
+		)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "167d7563-2e2d-49d8-a2cf-957e73f9771e")
+	)
+	(pad "2" thru_hole roundrect
+		(at 1.27 0.475)
+		(size 1.2 1.55)
+		(drill 0.5
+			(offset -0.25 -0.4)
+		)
+		(layers "*.Cu" "F.Mask" "F.Paste")
+		(remove_unused_layers yes)
+		(keep_end_layers no)
+		(roundrect_rratio 0.25)
+		(uuid "914496b2-d15f-4c9b-a178-8b7fe86de7d8")
+	)
+	(pad "2" smd roundrect
+		(at 1.27 0.475)
+		(size 1.2 1.55)
+		(drill
+			(offset -0.25 -0.4)
+		)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "7ce30b8f-bda8-4802-845d-800b84a8cce7")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/com_github_eez-open_eez-kicad-libraries/R_0805_2012Metric.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
