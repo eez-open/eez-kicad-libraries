@@ -28892,7 +28892,7 @@
 			(pin output line
 				(at -2.54 -22.86 0)
 				(length 2.54)
-				(name "Ethernet_SYNC_OUT(1.8v)"
+				(name "Ethernet_SYNC_OUT(3.3v)"
 					(effects
 						(font
 							(size 1.016 1.016)

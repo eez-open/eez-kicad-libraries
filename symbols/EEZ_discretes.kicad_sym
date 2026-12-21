@@ -3829,7 +3829,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "BCX51"
+	(symbol "BCX51TA"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -3846,7 +3846,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "BCX51"
+		(property "Value" "BCX51TA"
 			(at 2.54 -1.905 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3879,7 +3879,7 @@
 				)
 			)
 		)
-		(property "Description" "45V, 1A PNP medium power transistor"
+		(property "Description" "45V, 1A PNP medium power transistor (Diodes pinout)"
 			(at 0 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3890,7 +3890,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1727-BCX51TFCT-ND"
+		(property "DigiKey" "BCX51TACT-ND"
 			(at 0 -10.16 0)
 			(show_name yes)
 			(do_not_autoplace no)
@@ -3912,7 +3912,7 @@
 				)
 			)
 		)
-		(property "TME" "BCX51.115"
+		(property "TME" "BCX51TA"
 			(at 0 -15.24 0)
 			(show_name yes)
 			(do_not_autoplace no)
@@ -3923,7 +3923,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C130421"
+		(property "LCSC" "C460008"
 			(at 0 -17.78 0)
 			(show_name yes)
 			(do_not_autoplace no)
@@ -3934,10 +3934,10 @@
 				)
 			)
 		)
-		(symbol "BCX51_1_0"
+		(symbol "BCX51TA_1_0"
 			(rectangle
-				(start -0.254 -2.54)
-				(end 0.508 2.54)
+				(start -0.254 2.54)
+				(end 0.508 -2.54)
 				(stroke
 					(width 0)
 					(type default)

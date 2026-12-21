@@ -1,0 +1,267 @@
+(footprint "SK96_84_PIN"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 1.524 0)
+		(layer "F.SilkS")
+		(uuid "b6fb9800-58b4-4803-9aea-ee300753314d")
+		(effects
+			(font
+				(size 1.016 1.016)
+				(thickness 0.1524)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "SK96_84_PIN"
+		(at 35.56 -2.54 0)
+		(layer "F.Fab")
+		(uuid "79e64347-6f61-4a81-b52e-a01b93ef4a28")
+		(effects
+			(font
+				(size 2.286 2.286)
+				(thickness 0.254)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c3486e91-c75b-4803-83da-860a3fa824e6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4fdeccd3-acaa-4b47-8575-3803ef8e82ed")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 0 -8)
+		(end 84 -8)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0422cf4a-8595-446d-af06-30087cdbce1d")
+	)
+	(fp_line
+		(start 0 0)
+		(end 0 -8)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f67ee923-1c82-41a6-b19d-33cffe02288b")
+	)
+	(fp_line
+		(start 84 0)
+		(end 0 0)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "eba10f6a-db44-4b93-b42f-a45bd0e43890")
+	)
+	(fp_line
+		(start 84 0)
+		(end 84 -8)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2faea8b2-d134-4cfe-966f-90b6829ab941")
+	)
+	(fp_rect
+		(start -0.1016 -8.128)
+		(end 84.0994 0.1016)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "620b3ab1-cfd2-415c-87a3-dd11b43ca2f8")
+	)
+	(fp_line
+		(start 0 -8)
+		(end 0 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5567b7f1-4ec3-4ddb-9edb-e13ec22a44c4")
+	)
+	(fp_line
+		(start 0 -8)
+		(end 84 -8)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bf2cbd7f-e3be-4e47-9c92-52a53994b9c2")
+	)
+	(fp_line
+		(start 0 0)
+		(end 84 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "115b32da-4529-4c93-869d-d1c7741fa9f9")
+	)
+	(fp_line
+		(start 84 0)
+		(end 84 -8)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "25dcd8ef-b3d7-4300-87c7-2d1539708a01")
+	)
+	(pad "1" thru_hole circle
+		(at 10 -4)
+		(size 6.5 6.5)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0)
+		(clearance 0.5)
+		(thermal_bridge_angle 0)
+		(uuid "e5b9c615-0cd5-44b8-a667-f139f8375544")
+	)
+	(pad "2" thru_hole circle
+		(at 74 -4)
+		(size 6.5 6.5)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(clearance 0.5)
+		(thermal_bridge_angle 0)
+		(uuid "d7660f9d-3048-4241-809d-68985d105207")
+	)
+	(embedded_fonts no)
+	(model "${KICAD7_3RD_PARTY}/3dmodels/com_github_eez-open_eez-kicad-libraries/sk096.stp"
+		(offset
+			(xyz 0 1.5 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 -90)
+		)
+	)
+	(model "${KICAD7_3RD_PARTY}/3dmodels/com_github_eez-open_eez-kicad-libraries/sk096.stp"
+		(offset
+			(xyz 10 1.5 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 -90)
+		)
+	)
+	(model "${KICAD7_3RD_PARTY}/3dmodels/com_github_eez-open_eez-kicad-libraries/sk096.stp"
+		(offset
+			(xyz 20 1.5 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 -90)
+		)
+	)
+	(model "${KICAD7_3RD_PARTY}/3dmodels/com_github_eez-open_eez-kicad-libraries/sk096.stp"
+		(offset
+			(xyz 30 1.5 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 -90)
+		)
+	)
+	(model "${KICAD7_3RD_PARTY}/3dmodels/com_github_eez-open_eez-kicad-libraries/sk096.stp"
+		(offset
+			(xyz 40 1.5 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 -90)
+		)
+	)
+	(model "${KICAD7_3RD_PARTY}/3dmodels/com_github_eez-open_eez-kicad-libraries/sk096.stp"
+		(offset
+			(xyz 50 1.5 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 -90)
+		)
+	)
+	(model "${KICAD7_3RD_PARTY}/3dmodels/com_github_eez-open_eez-kicad-libraries/sk096.stp"
+		(offset
+			(xyz 60 1.5 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 -90)
+		)
+	)
+	(model "${KICAD7_3RD_PARTY}/3dmodels/com_github_eez-open_eez-kicad-libraries/sk096.stp"
+		(offset
+			(xyz 70 1.5 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 -90)
+		)
+	)
+	(model "${KICAD7_3RD_PARTY}/3dmodels/com_github_eez-open_eez-kicad-libraries/sk096.stp"
+		(offset
+			(xyz 74 1.5 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 -90)
+		)
+	)
+)

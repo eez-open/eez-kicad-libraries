@@ -1,34 +1,154 @@
-(footprint "PCB-MB-01" (version 20221018) (generator pcbnew)
-  (layer "F.Cu")
-  (fp_text reference "REF**" (at 0 -2.2) (layer "F.SilkS") hide
-      (effects (font (size 0.8128 0.8128) (thickness 0.1524) bold))
-    (tstamp 9a3fe748-71ec-4bd3-a826-de86ea428231)
-  )
-  (fp_text value "Val**" (at 0 0) (layer "F.Fab")
-      (effects (font (size 1.27 1.27) (thickness 0.15)))
-    (tstamp f4839134-eec4-4877-ad32-4934b740e9f5)
-  )
-  (fp_rect (start -11.5 -3) (end 4.5 3)
-    (stroke (width 0.05) (type default)) (fill none) (layer "F.CrtYd") (tstamp 6e2eaa17-b449-421d-83b9-78d9a6cf288c))
-  (fp_line (start -11.5 -3) (end -11.5 3)
-    (stroke (width 0.254) (type solid)) (layer "F.Fab") (tstamp 93665e9e-811a-4e1c-9200-4b71a0b478ed))
-  (fp_line (start -11.5 -3) (end -4.5 -3)
-    (stroke (width 0.254) (type solid)) (layer "F.Fab") (tstamp e4ef9794-d0a6-43a8-8eb1-81f77e8362be))
-  (fp_line (start -11.5 3) (end -4.5 3)
-    (stroke (width 0.254) (type solid)) (layer "F.Fab") (tstamp 836f7a29-a9f4-48ce-872b-34a9c8fc6eb6))
-  (fp_line (start -4.5 -3) (end -4.5 3)
-    (stroke (width 0.254) (type solid)) (layer "F.Fab") (tstamp 1bc919ab-7a34-4631-81e3-aaef0de8cebf))
-  (fp_line (start -4.5 -3) (end 4.5 -3)
-    (stroke (width 0.254) (type solid)) (layer "F.Fab") (tstamp 5011c8af-0e6e-41bf-9d6b-29a7387b2e27))
-  (fp_line (start -4.5 3) (end 4.5 3)
-    (stroke (width 0.254) (type solid)) (layer "F.Fab") (tstamp 4547896b-566e-4db7-831b-a009a2669a38))
-  (fp_line (start 4.5 -3) (end 4.5 3)
-    (stroke (width 0.254) (type solid)) (layer "F.Fab") (tstamp 62a310c3-601e-4ead-be4c-e4823e13750e))
-  (pad "" thru_hole circle (at 0 0) (size 5.5 5.5) (drill 3.2) (layers "*.Cu" "*.Mask")
-    (solder_mask_margin 0.0762) (tstamp 617c6149-5f6d-453c-a7e7-141c30ab2bb7))
-  (model "${KICAD7_3RD_PARTY}/3dmodels/com_github_eez-open_eez-kicad-libraries/PCB-MB-01.stp"
-    (offset (xyz -3.5 0 11.35))
-    (scale (xyz 1 1 1))
-    (rotate (xyz -90 0 0))
-  )
+(footprint "PCB-MB-01"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -2.2 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "cee81f3f-52b2-421b-9f75-0daef6a4911a")
+		(effects
+			(font
+				(size 0.8128 0.8128)
+				(thickness 0.1524)
+				(bold yes)
+			)
+		)
+	)
+	(property "Value" "Val**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "38fda1d3-fd54-4271-88ce-65b683b87801")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "28130cd6-62a7-4ec9-b64c-e8e09ad401a9")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7a525ab3-c446-452d-8ce1-75ae08873470")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -11.5 -3)
+		(end 4.5 3)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "484ecaf1-9a96-47dd-8a50-5fb831181493")
+	)
+	(fp_line
+		(start -11.5 -3)
+		(end -11.5 3)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3520a098-7cec-4b7f-876a-1f73d797c861")
+	)
+	(fp_line
+		(start -11.5 -3)
+		(end -4.5 -3)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cc724eb9-6c57-470f-b2aa-2cb90171a228")
+	)
+	(fp_line
+		(start -11.5 3)
+		(end -4.5 3)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8f222f74-9c58-490f-a5b5-0a04f321ceca")
+	)
+	(fp_line
+		(start -4.5 -3)
+		(end -4.5 3)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a72818aa-0460-4d13-9fc8-359471e81f76")
+	)
+	(fp_line
+		(start -4.5 -3)
+		(end 4.5 -3)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "81943d7f-e08e-489a-9399-45513643fe64")
+	)
+	(fp_line
+		(start -4.5 3)
+		(end 4.5 3)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7d30cd6c-69a9-427c-9ae0-12b5f4e7baaa")
+	)
+	(fp_line
+		(start 4.5 -3)
+		(end 4.5 3)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0967a0b5-52c9-4831-8f86-a455bc83e11c")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 3.2 3.2)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask")
+		(solder_mask_margin 0.0762)
+		(uuid "e89ee9c0-4e50-4b92-a3c2-6c114f8f12f9")
+	)
+	(embedded_fonts no)
+	(model "${KICAD7_3RD_PARTY}/3dmodels/com_github_eez-open_eez-kicad-libraries/PCB-MB-01.stp"
+		(offset
+			(xyz -3.5 0 11.35)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
 )

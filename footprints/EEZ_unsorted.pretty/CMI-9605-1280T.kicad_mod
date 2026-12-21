@@ -1,12 +1,12 @@
 (footprint "CMI-9605-1280T"
-	(version 20240108)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
 		(at 0 -4.953 0)
 		(layer "F.SilkS")
-		(uuid "da992a51-8803-4c60-9466-a6b24abb7c9c")
+		(uuid "d92120f7-8697-455a-abd7-a2d5782dfbd6")
 		(effects
 			(font
 				(size 0.8128 0.8128)
@@ -19,7 +19,7 @@
 	(property "Value" "CMI-9605-1280T"
 		(at -2.8575 0.635 0)
 		(layer "F.Fab")
-		(uuid "cb05a63f-5dea-4ab9-b785-61ccc6f74718")
+		(uuid "84bc1319-cc98-4cdd-9ab1-99a14e5d4543")
 		(effects
 			(font
 				(size 0.9144 0.9144)
@@ -28,25 +28,12 @@
 			(justify left bottom)
 		)
 	)
-	(property "Footprint" "CMI-9605-1280T"
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "263d8a20-4bfe-4061-9bdc-8a67539238eb")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "82cbad6a-adce-43c4-88b2-2cb4485cc6f9")
+		(uuid "81bc09cd-00f7-43a0-812a-c7ac62441ca4")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -59,7 +46,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "196424e4-942b-4fd5-9af6-fae37b99bd0d")
+		(uuid "3e3f6cd1-71aa-4207-bc37-2128522d2fd8")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -68,6 +55,7 @@
 		)
 	)
 	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -2.286 -2.4765)
 		(end -1.524 -2.4765)
@@ -76,7 +64,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "5ab2ae50-61bc-403c-a394-d7866828e652")
+		(uuid "6d5be045-3c34-47f1-a69f-0bbf0a41f4db")
 	)
 	(fp_line
 		(start -1.905 -2.0955)
@@ -86,7 +74,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "3aa11583-c559-406b-90ad-f27a8baad3ea")
+		(uuid "7bd8d916-1604-423d-9640-620806512404")
 	)
 	(fp_circle
 		(center -1.905 -2.4765)
@@ -95,9 +83,9 @@
 			(width 0.1524)
 			(type solid)
 		)
-		(fill none)
+		(fill no)
 		(layer "F.SilkS")
-		(uuid "196a6402-a389-43ab-8ddd-06104157bffb")
+		(uuid "088fa1e8-2495-4970-88a9-ea53f7cb2315")
 	)
 	(fp_circle
 		(center 0 0)
@@ -106,9 +94,9 @@
 			(width 0.1)
 			(type default)
 		)
-		(fill none)
+		(fill no)
 		(layer "F.SilkS")
-		(uuid "670f6742-488f-4ea1-8dd3-32464d8a4800")
+		(uuid "7a994466-1e33-420a-bcb0-119618130353")
 	)
 	(fp_circle
 		(center 0 0)
@@ -117,9 +105,9 @@
 			(width 0.1)
 			(type default)
 		)
-		(fill none)
+		(fill no)
 		(layer "F.SilkS")
-		(uuid "1a024504-508c-49f7-8ece-2300faa19943")
+		(uuid "3f03dd7e-e987-407a-9cdd-7dbe86340c06")
 	)
 	(fp_circle
 		(center 0 0)
@@ -128,9 +116,9 @@
 			(width 0.05)
 			(type default)
 		)
-		(fill none)
+		(fill no)
 		(layer "F.CrtYd")
-		(uuid "542ba178-1745-408b-8527-8a37d8f72a9b")
+		(uuid "02689b9a-af5d-49ff-baca-cf6e967a599b")
 	)
 	(pad "+B" thru_hole roundrect
 		(at 0 -2.5)
@@ -143,7 +131,7 @@
 		(chamfer top_left top_right bottom_left bottom_right)
 		(solder_mask_margin 0.0635)
 		(thermal_bridge_angle 0)
-		(uuid "09334464-71d2-455b-8f60-3f91757f4fd1")
+		(uuid "bf892bbb-c341-4e2d-ba02-a51a6cc5584e")
 	)
 	(pad "-B" thru_hole circle
 		(at 0 2.5)
@@ -153,8 +141,9 @@
 		(remove_unused_layers no)
 		(solder_mask_margin 0.0635)
 		(thermal_bridge_angle 0)
-		(uuid "ebeb0dfd-c3c7-40b0-81fd-9d0aa1c008d5")
+		(uuid "ed7c5654-7aa7-4fdb-81d3-936df15769fd")
 	)
+	(embedded_fonts no)
 	(model "${KICAD7_3RD_PARTY}/3dmodels/com_github_eez-open_eez-kicad-libraries/CUI_DEVICES_CMI-9605-1280T.step"
 		(offset
 			(xyz 0 0 5)
